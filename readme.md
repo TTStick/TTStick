@@ -100,7 +100,7 @@
 - **[Hearts-for-Trans](https://github.com/TTStick/Hearts-for-Trans)** — 住在 Windows 11 任务栏角落的像素风彩旗心 🏳️‍🌈🏳️‍⚧️
 - **[miao-yu](https://github.com/TTStick/miao-yu)** 🔒 — 猫语：完全离线的安卓 App，录下猫叫并标注情境，慢慢学会你家这一只猫的叫法
 - **[a-file-relay](https://github.com/TTStick/a-file-relay)** — 自建的文件交换站，像共享文件夹一样管理文件
-- **[modle-download-for-nas](https://github.com/TTStick/modle-download-for-nas)** 🔒 — NAS 本地模型克隆站：HuggingFace / ModelScope / GitHub 一键克隆、分类浏览，作可挂载的本地模型源
+- **[model-download-for-nas](https://github.com/TTStick/model-download-for-nas)** 🔒 — NAS 本地模型克隆站：HuggingFace / ModelScope / GitHub 一键克隆、分类浏览，作可挂载的本地模型源
 - **[desktop-tutorial](https://github.com/TTStick/desktop-tutorial)** 🔒 — GitHub Desktop 教程仓库
 
 </details>

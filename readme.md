@@ -4,7 +4,7 @@
 
 # ✨ Hi, I'm XiaoMwY ✨
 
-❤️Vibecoding&Claude ｜ 🏫中国 高中学生 ｜ 🍥TransGirl ｜ 📓2009/17 ｜ 🐱喜欢猫猫 ｜ 💡想探索一些有意思的硬件和软件
+❤️ Vibe Coding & Claude ｜ 🏫 中国高中生 ｜ 🍥 TransGirl ｜ 📓 2009/17 ｜ 🐱 喜欢猫猫 ｜ 💡 想探索有意思的硬件和软件
 
 [🌐 猫窝](https://mycat.xioix.xin/) · [🐾 项目](#-projects) · [🛠 技术栈](#-tech-stack) · [📊 数据](#-stats)
 
@@ -27,6 +27,22 @@
   <a href="https://github.com/TTStick/meowtopia"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></a>
 </p>
 
+<h3 align="center">💬 <a href="https://github.com/TTStick/wenyan">wenyan</a> · 温言</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TTStick/wenyan/main/docs/images/ui-keyboard.png" width="250" alt="键盘候选栏给出更柔和的整句改写" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/TTStick/wenyan/main/docs/images/ui-cards.png" width="250" alt="用风格卡定义你说话的样子" />
+</p>
+
+<b>温言 · 端侧 AI 输入法</b> — 把「你想怎么说话」写成风格卡，打字时给联想、补全、整句改写和润色；建议不点就不上屏，模型跑在手机里。引擎在 <a href="https://github.com/TTStick/wenyan">wenyan</a>（C++ / llama.cpp），Android 输入法在 <a href="https://github.com/TTStick/wenyan-ime">wenyan-ime</a>。
+
+<p align="center">
+  <a href="https://github.com/TTStick/wenyan"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /></a>
+  <a href="https://github.com/TTStick/wenyan-ime"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /></a>
+  <a href="https://github.com/TTStick/wenyan"><img src="https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E5%8F%91%E4%B8%AD-yellow?style=flat-square" alt="开发中" /></a>
+</p>
+
 <h3 align="center">🌱 <a href="https://github.com/TTStick/Before-Long">Before-Long</a> · 在头发变长之前</h3>
 
 <p align="center"><img src="https://raw.githubusercontent.com/TTStick/Before-Long/main/docs/images/title.jpg" width="200" alt="标题画面：窗边的背影，一头长发" /></p>
@@ -37,7 +53,7 @@
   <a href="https://github.com/TTStick/Before-Long/releases/latest"><img src="https://img.shields.io/badge/下载-APK-3DDC84?style=flat-square&logo=android&logoColor=white" alt="下载 APK" /></a>
 </p>
 
-<sub>🔒 标记为私有仓库 · 点开下面的标题展开全部项目</sub>
+<sub>🔒 标记为私有仓库 · 点开下面的标题展开全部项目（不含未改动的 fork）</sub>
 
 <details>
 <summary><b>🍎 Apple 生态</b> · 5 个项目</summary>
@@ -78,12 +94,23 @@
 </details>
 
 <details>
-<summary><b>🎮 游戏与小工具</b> · 3 个项目</summary>
+<summary><b>🎮 游戏与小工具</b> · 5 个项目</summary>
 <br>
 
 - **[Hearts-for-Trans](https://github.com/TTStick/Hearts-for-Trans)** — 住在 Windows 11 任务栏角落的像素风彩旗心 🏳️‍🌈🏳️‍⚧️
+- **[miao-yu](https://github.com/TTStick/miao-yu)** 🔒 — 猫语：完全离线的安卓 App，录下猫叫并标注情境，慢慢学会你家这一只猫的叫法
 - **[a-file-relay](https://github.com/TTStick/a-file-relay)** — 自建的文件交换站，像共享文件夹一样管理文件
+- **[modle-download-for-nas](https://github.com/TTStick/modle-download-for-nas)** 🔒 — NAS 本地模型克隆站：HuggingFace / ModelScope / GitHub 一键克隆、分类浏览，作可挂载的本地模型源
 - **[desktop-tutorial](https://github.com/TTStick/desktop-tutorial)** 🔒 — GitHub Desktop 教程仓库
+
+</details>
+
+<details>
+<summary><b>🍴 Fork 与二次开发</b> · 2 个项目</summary>
+<br>
+
+- **[deepseek-api-ui](https://github.com/TTStick/deepseek-api-ui)** — 在官方 Chat Demo 上移植记忆系统，并做成手机 App
+- **[v2rayNG-Tailclient-android](https://github.com/TTStick/v2rayNG-Tailclient-android)** — 给 v2rayNG 集成 Tailscale 组网
 
 </details>
 
@@ -92,6 +119,7 @@
 ### 🛠 Tech Stack
 
 <p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
@@ -110,15 +138,13 @@
 ### 📊 Stats
 
 <p align="center">
-  <img width="420" alt="GitHub Stats" src="https://github-readme-stats-eight-theta.vercel.app/api?username=TTStick&show_icons=true&theme=rose_pine&hide_border=true&bg_color=191724" />
+  <img alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TTStick&theme=github_dark&bg_color=191724&title_color=f4a7b9&text_color=e0def4&icon_color=c4a7e7&border_color=191724&hide_logo=true" />
+  &nbsp;&nbsp;
+  <img alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TTStick&theme=github_dark&bg_color=191724&title_color=f4a7b9&text_color=e0def4&border_color=191724" />
 </p>
 
 <p align="center">
   <img width="420" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=TTStick&theme=rose_pine&hide_border=true&background=191724" />
-</p>
-
-<p align="center">
-  <img width="420" alt="Top Languages" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=TTStick&layout=compact&theme=rose_pine&hide_border=true&bg_color=191724" />
 </p>
 
 ---

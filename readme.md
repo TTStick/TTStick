@@ -43,6 +43,18 @@
   <a href="https://github.com/TTStick/wenyan"><img src="https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%BC%80%E5%8F%91%E4%B8%AD-yellow?style=flat-square" alt="开发中" /></a>
 </p>
 
+<h3 align="center">🗄️ <a href="https://github.com/TTStick/srv2nas-clone">srv2nas-clone</a> · PullVault</h3>
+
+<p align="center"><img src="https://raw.githubusercontent.com/TTStick/srv2nas-clone/main/docs/banner.svg" width="100%" alt="PullVault — NAS 主动拉取服务器备份" /></p>
+
+<b>PullVault · NAS 备份管理器</b> — 跑在 NAS 的 Docker 里，用固定指纹的 SSH + rsync 主动拉取游戏服 / 网站服务器，存成带硬链接增量的时间点快照；服务器不用开备份端口，也碰不到 NAS。
+
+<p align="center">
+  <a href="https://github.com/TTStick/srv2nas-clone"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
+  <a href="https://github.com/TTStick/srv2nas-clone"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /></a>
+  <a href="https://github.com/TTStick/srv2nas-clone"><img src="https://img.shields.io/badge/MIT-1b7a65?style=flat-square" alt="MIT" /></a>
+</p>
+
 <h3 align="center">🌱 <a href="https://github.com/TTStick/Before-Long">Before-Long</a> · 在头发变长之前</h3>
 
 <p align="center"><img src="https://raw.githubusercontent.com/TTStick/Before-Long/main/docs/images/title.jpg" width="200" alt="标题画面：窗边的背影，一头长发" /></p>
